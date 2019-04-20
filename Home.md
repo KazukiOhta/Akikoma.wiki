@@ -1,0 +1,6 @@
+Welcome to the Akikoma wiki!
+
+とりあえず参考にしたページのリンクを貼りまくります。
+- [StackOverFlow 1画面に複数のUICollectionViewの実装方法](https://ja.stackoverflow.com/questions/22628/1%E7%94%BB%E9%9D%A2%E3%81%AB%E8%A4%87%E6%95%B0%E3%81%AEuicollectionview%E3%81%AE%E5%AE%9F%E8%A3%85%E6%96%B9%E6%B3%95)
+- [[iPhone] UICollectionView で マス目表示
+](https://i-app-tec.com/ios/collectionview.html)
