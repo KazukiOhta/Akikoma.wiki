@@ -5,3 +5,4 @@ Welcome to the Akikoma wiki!
 - [[iPhone] UICollectionView で マス目表示
 ](https://i-app-tec.com/ios/collectionview.html)
 - [Qiita 【Swift】コードを使った二つの画面遷移の方法](https://qiita.com/zlia_7/items/e99b77372d8c0f38d98b)
+- [Xcode で Storyboard を使っていたら出てきた Auto Layout 警告の直し方](http://neos21.hatenablog.com/entry/2019/01/07/080000)
