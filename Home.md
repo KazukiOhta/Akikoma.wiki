@@ -7,6 +7,8 @@ Welcome to the Akikoma wiki!
 - [Qiita 【Swift】コードを使った二つの画面遷移の方法](https://qiita.com/zlia_7/items/e99b77372d8c0f38d98b)
 - [Xcode で Storyboard を使っていたら出てきた Auto Layout 警告の直し方](http://neos21.hatenablog.com/entry/2019/01/07/080000)
 - [【Swift4】UIColorを#ffffffなどの16進数の文字列（Hex）で指定する方法](http://program-life.com/493)
+
+
 よくあるエラー
 ```
 2019-04-20 15:34:25.170770+0900 Akikoma[11818:706671] -[Akikoma.AkikomaEditViewController collectionView:numberOfItemsInSection:]: unrecognized selector sent to instance 0x7fb7a7d0b8c0
