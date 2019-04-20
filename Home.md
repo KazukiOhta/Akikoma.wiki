@@ -7,7 +7,7 @@ Welcome to the Akikoma wiki!
 - [Qiita 【Swift】コードを使った二つの画面遷移の方法](https://qiita.com/zlia_7/items/e99b77372d8c0f38d98b)
 - [Xcode で Storyboard を使っていたら出てきた Auto Layout 警告の直し方](http://neos21.hatenablog.com/entry/2019/01/07/080000)
 - [【Swift4】UIColorを#ffffffなどの16進数の文字列（Hex）で指定する方法](http://program-life.com/493)
-
+- [2.25.1. ビット演算子 | 高度な演算子 | Swift](http://www.studiogalago.com/the-swift-programming-language/language-guide/advanced-operators/bitwise-operators/)
 
 よくあるエラー
 ```
