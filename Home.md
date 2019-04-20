@@ -9,7 +9,7 @@ Welcome to the Akikoma wiki!
 - [【Swift4】UIColorを#ffffffなどの16進数の文字列（Hex）で指定する方法](http://program-life.com/493)
 - [2.25.1. ビット演算子 | 高度な演算子 | Swift](http://www.studiogalago.com/the-swift-programming-language/language-guide/advanced-operators/bitwise-operators/)
 - [SetTitle とSetTitleColor](https://swift.tecc0.com/?p=677)
-
+- [UIButtonのスタイルの変更方法まとめ](https://qiita.com/ryotakodaira/items/44e8f589172be4a4f3d1)
 
 よくあるエラー
 ```
